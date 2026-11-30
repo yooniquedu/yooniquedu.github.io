@@ -31,7 +31,14 @@ included because the CV does not supply any.
 
 ## Deploy to GitHub Pages
 
-The files are prepared locally; repository creation and deployment are still pending.
+The site is deployed on GitHub Pages.
+
+- Live site: https://yooniquedu.github.io/
+- Repository: https://github.com/yooniquedu/yooniquedu.github.io
+- Publishing source: main branch, / (root)
+- Issues are enabled for peer contributions.
+
+The steps below describe how to configure the deployment.
 
 1. In the `yooniquedu` account, create a **public** repository named
    `yooniquedu.github.io` (or use that repository if it already exists).
